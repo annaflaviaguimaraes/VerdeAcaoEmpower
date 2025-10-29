@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: rgb(124, 229, 124);
+  width: 200%;
+  height: 40vh;
+}
+
+h2 {
+  background-color: #66bb6a;
+  display: block;
+  display: inline;
+  display: inline-block;
+  width: 30%;
+  color: #ffffff;
+}
+
+nav {
+  display: inline-block;
+  width: 40%;
+  text-align: end;
+}
+nav a {
+  margin-right: 20px;
+  text-decoration: none;
+}
+
+.background {
+  height: 70vh;
+  background-image: url("./asstes/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #ffffff;
+  text-align: center;
+  padding-top: 180px;
+}
+.background h1 {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  font-family: "Sansita Swashed", sans-serif;
+}
+.background p {
+  font-size: 2rem;
+  width: 50%;
+  margin-bottom: 20px;
+  margin-left: 450px;
+}
+.background button {
+  background-color: #66BB6A;
+  color: #ffffff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+}/*# sourceMappingURL=sytle.css.map */
