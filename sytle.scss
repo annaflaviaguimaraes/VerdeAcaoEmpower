@@ -5,9 +5,11 @@
 }
 
 header {
-  background-color: rgb(124, 229, 124);
-  width: 200%; //Largura W
-  height: 40vh; //Altura H
+  background-color: #66BB6A;
+  color: #ffffff;
+  height: 10vh; //Altura do cabeçalho
+  
+
 
   //padding-left: 50px; //Move internamente da esquerda para a direita
 
@@ -24,52 +26,62 @@ header {
   // margin-right: 40px;  //Move todo o elemento da direita para a esquerda
 
   // margin-bottom:  40px; //Move todo o elemento de baixo para cima
-}
+
 
  h2 {
-    background-color: #66bb6a;
     display: block; //Ocupa toda a linha (horizontal/largura) independente do tamanho do elemento, comportamento de <div> , <h1>, <p> ...
-
-    display: inline; //Ocupa somente o espaço do elemento, comportamento da tag <a> e <span>
-
-    //O que vamos utilizar - display: inline-block;
+    display: inline; //Ocupa somente o espaço do elemento, comportamento da tag <a> e <span>  //O que vamos utilizar - display: inline-block;
     display: inline-block; //Deixa na mesma linha e permite o controle de larguras e alturas
-    width: 30%;
-    color: #ffffff;
+    margin-top: 40px;
+    width: 40%;
+    padding-left: 160px;
   }
+
+  //display: block; - Ocupa toda a linha
+  //display: inline;- Ocupa somente o tamanho necessário
+  //width: 40%; - Com o inline, ele não aceita tamanhos.
+  // display: inline-block; - Deixa namesma linha,e permite o controle de largura e altura
 
   nav {
-    //background-color: #d2aed2;
-    display: inline-block;
-    width: 40%;
-    text-align: end;
-
-  a {
-      margin-right: 20px;
+   display: block;
+   display: inline;
+   display: inline-block;
+   width: 40%;
+   text-align: end;
+  
+     a {
+      margin-right: 40px; // espaço entre os links
+      color: #ffffff;
       text-decoration: none; //Tira a estilização padrão da tag <a>
+     } 
     }
-  }
+}
 
 .background {
-    height: 70vh;
+    height: 60vh;
     background-image: url("./asstes/background.png");
-    background-repeat: no-repeat;
+    background-repeat: no-repeat ;
     background-size: cover;
     color: #ffffff;
     text-align: center;
     padding-top: 180px;
-   
+  
+
     h1 {
         font-size: 5rem;
-        margin-bottom: 20px;
         font-family: "Sansita Swashed", sans-serif;
-    }
+        margin-top: 20px;
+            }
+
+
     p {
         font-size: 2rem;
-        width: 50%;
+        width: 80%;
         margin-bottom: 20px;
-        margin-left: 450px;
-    }
+        margin-left: 100px;
+     }
+
+
     button {
         background-color: #66BB6A;
         color: #ffffff;
@@ -77,4 +89,147 @@ header {
         padding: 15px 30px;
         border-radius: 30px;
     }
+  }
+
+  .cards {
+  background-color: #F1F8E9;
+  text-align: center;
+  }
+    
+
+.card {
+  width: 20vw;
+  height: auto;
+  background-color: #ffffff;
+  border-radius: 20px;  
+  display: inline-block;
+
+
+img { 
+  width: 100%;
+   border-radius: 20px 20px 0 0; 
+} 
+
+h3 {
+  margin-top: 20px;
+  font-size: 1.25rem;
 }
+
+p {
+  margin-top: 20px;
+}
+
+  button {
+  margin-top: 30px;
+  padding: 10px;
+  background-color: #66BB6A;
+  color: #ffffff;
+  border: none;
+  font-size: 1.25rem;
+  border-radius: 20px;
+  }
+}
+
+
+.formulario {
+  background: #E8F5E9;
+  text-align: center;
+  padding: 5% 2%;
+
+  h2 {
+    font-size:"Sansita Swashed", sans-serif;
+    margin-bottom: 1rem;
+
+  }
+
+  p {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+  }
+
+.inputs {
+  display: flex;
+  gap: 1rem;
+  max-width: 400px;
+  margin: 0 auto;
+  flex-direction: column;
+
+  label {
+    font-size: 1rem;
+    text-align: left;
+
+  }
+
+input,
+select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border 1px;
+  border-radius: 20px;
+  font-size: 1rem;
+}
+
+button {
+      width: 100%;
+      padding: 0.75rem;
+      background-color: #66bb6a;
+      color: #ffffff;
+      border: none;
+      font-size: 1.25rem;
+      border-radius: 10px;
+      
+     
+    }
+  }
+}
+
+footer {
+  background-color: #66bb6a;
+  height: 10vh;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+ 
+}
+
+
+  header {
+    flex-direction: column;
+    height: auto;
+    padding: 1rem 5%;
+    
+    
+    h2 {
+      margin-bottom: 0.5rem;
+    }
+  }
+
+  .background {
+    height: auto;
+    padding: 3rem 2%;
+    
+    
+    h1 {
+      font-size: 2.5rem;
+    }
+    
+    
+    p {
+      font-size: 1rem;
+    }
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  
+
+
+
+
+
+ 
