@@ -35,6 +35,8 @@ header {
     margin-top: 40px;
     width: 40%;
     padding-left: 160px;
+    padding-left: 160px;
+
   }
 
   //display: block; - Ocupa toda a linha
@@ -54,7 +56,7 @@ header {
       color: #ffffff;
       text-decoration: none; //Tira a estilização padrão da tag <a>
      } 
-    }
+  }
 }
 
 .background {
@@ -71,8 +73,7 @@ header {
         font-size: 5rem;
         font-family: "Sansita Swashed", sans-serif;
         margin-top: 20px;
-            }
-
+      }
 
     p {
         font-size: 2rem;
@@ -90,33 +91,36 @@ header {
         border-radius: 30px;
     }
   }
-
-  .cards {
-  background-color: #F1F8E9;
-  text-align: center;
-  }
-    
-
-.card {
+ 
+  
+.cards {
+ 
   width: 20vw;
-  height: auto;
-  background-color: #ffffff;
-  border-radius: 20px;  
+  height: 50vh;
+  border-radius: 20px;
   display: inline-block;
+  background-color: #f1f8e9;
+  flex-direction: column;
+  justify-content: space-evenly;
+  text-align: center;
 
 
 img { 
   width: 100%;
-   border-radius: 20px 20px 0 0; 
+  border-radius: 10px 10px; 
 } 
 
 h3 {
-  margin-top: 20px;
-  font-size: 1.25rem;
+  width: 20px;
+  font-size: 2rem;
+  text-align: center;
 }
 
 p {
   margin-top: 20px;
+  text-align: center;
+  font-size: 1.25rem;
+  
 }
 
   button {
@@ -164,7 +168,6 @@ input,
 select {
   width: 100%;
   padding: 0.75rem 1rem;
-  border 1px;
   border-radius: 20px;
   font-size: 1rem;
 }
@@ -221,10 +224,7 @@ footer {
     }
   }
 
-  .cards {
-    flex-direction: column;
-    align-items: center;
-  }
+  
 
   
 
